@@ -1,0 +1,29 @@
+# Bounty System
+
+The MapLibre Organization incentivizes with a Bounty System contributions in directions that are important to the community but that would usually not be covered by volunteers and third-party contributors.
+
+Bounties are tasks on which people can work to earn a cash prize. The scope and deliverable of a Bounty are defined in advance.
+
+### Community
+
+The community gives feedback on a high level about which categories of Bounties are most important to them. Examples for categories could be custom coordinate system support in MapLibre GL JS or improved documentation in MapLibre GL Native.
+
+### Governing Board
+
+The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to individual categories, taking into account the feedback from the community. It is the task of the [Coordinator](https://github.com/maplibre/maplibre/wiki/Paid-Roles#coordinator-role) to draft a budget for allocation of Bounty resources to categories such that the Governing Board has a basis for discussion.
+
+### Coordinator and Maintainers
+
+The [Maintainers](https://github.com/maplibre/maplibre/wiki/Paid-Roles#maintainer-role) draft the allocation of resources within a category to individual Bounties. This allocation within the categories gets approved by the Coordinator. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
+
+### Developers
+
+[Developers](https://github.com/maplibre/maplibre/wiki/Paid-Roles#developer-role) can search the GitHub Issues for Bounties and if they find one that is interesting to them, they can apply to it by asking to get the Bounty assigned to them. The Maintainers make a recommendation on the assignment to the Coordinator who will decide on the assignment.
+
+Maintainers are tracking the progress of Developers working on Bounties. Once a Bounty is completed, the Maintainers make a recommendation to the Coordinator that the cash prize should be paid out and the Coordinator has to approve the payment.
+
+### Resolving Role Conflicts
+
+Maintainers can work on Bounties. In this case, the Coordinator can ask other Maintainers or people from the community if the deliverables are met and the quality of the contribution was sufficient.
+
+The Coordinator can also work on Bounties. In this case, a Governing Board member takes over the coordination role for the Bounty in question.
