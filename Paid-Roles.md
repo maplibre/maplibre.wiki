@@ -55,7 +55,7 @@ The Coordinator role takes care of management tasks in the MapLibre Organization
     * Schedule meetings
     * Take meeting notes
     * Draft strategies
-    * Implement Bounty system
+    * Maintain [Bounty System](https://github.com/maplibre/maplibre/wiki/Bounty-System)
     * Prepare financial reports
     * Prepare time tracking reports
 
@@ -117,27 +117,14 @@ Different skills are needed depending on the repository a Maintainer will work o
   * Verify and improve performance
   * Reduce code duplication
   * Update dependencies
+  * Support [Bounty System](https://github.com/maplibre/maplibre/wiki/Bounty-System)
 
 ## Developer Role
 
-Developers work on Bounties, i.e., on tasks with a predefined compensation and scope. Developers do not need to track time, instead, they invoice the Bounties they completed.
+Developers work on [Bounties](https://github.com/maplibre/maplibre/wiki/Bounty-System), i.e., on tasks with a predefined compensation and scope. Developers do not need to track time, instead, they invoice the Bounties they completed.
 
 People interested in working on Bounties should apply to the Developer role. Once they are in the pool of Developers, they can show interest to work on specific Bounties. The Maintainers and Coordinator handle the assignment of Bounties to interested Developers based on their skills.
 
-### Requirements
-
-  * Enthusiasm for maps
-  * Good self-management
-
-### Good to Have
-
-  * Familiarity with the community
-  * Familiarity with the the web or native code bases
-
-### Responsibilities
-
-  * Apply for Bounties which suit skill set
-  * Work on Bounties to a large degree independently
-  * Deliver Bounties in predefined time frame
+The requirements and responsibilities depend on the specific Bounty a person works on. Feel free to apply to the Developer role even if you are not an expert in map rendering.
 
 
