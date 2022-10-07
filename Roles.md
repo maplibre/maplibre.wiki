@@ -1,13 +1,13 @@
 
-# Paid Roles
+# Roles
 
-The MapLibre Organization offers paid roles for coordination, maintenance, and development to ensure that everyone involved in contributing to the MapLibre Projects gets the most out of their time and that our users get the most out of the Projects.
+The MapLibre Organization has roles for coordination, maintenance, and development to ensure that everyone involved in contributing to the MapLibre Projects gets the most out of their time and that our users get the most out of the Projects.
 
-The primary goal of the paid roles is to create an environment in which volunteers and third-party contributors can focus on the parts which matter most to them.
+The primary goal of the roles is to create an environment in which volunteers and third-party contributors can focus on the parts which matter most to them.
 
-The paid roles are funded by GitHub Sponsors, by OpenCollective donations, and to a large majority by the participants of the MapLibre Sponsorship Program. Read more about our sponsors at https://maplibre.org/sponsors/.
+The roles are funded by GitHub Sponsors, by OpenCollective donations, and to a large majority by the participants of the MapLibre Sponsorship Program. Read more about our sponsors at https://maplibre.org/sponsors/.
 
-The MapLibre Organization uses OpenSourceCollective as its fiscal host. To be able to compensate people in paid roles worldwide, we require that they are freelancers who invoice the MapLibre Organization and who pay income taxes etc in the country they live in themselves.
+The MapLibre Organization uses OpenSourceCollective as its fiscal host. To be able to compensate people worldwide, we require that they are freelancers who invoice the MapLibre Organization and who pay income taxes etc in the country they live in themselves.
 
 ## Apply Now
 
