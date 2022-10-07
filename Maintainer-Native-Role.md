@@ -1,8 +1,12 @@
-## Maintainer Native Role
+# Maintainer Native Role
 
 The Maintainer Native Role takes care of MapLibre GL Native. Maintainers track their time and invoice monthly based on an agreed hourly rate. Maintainers focus on maintenance and leave code development to others, e.g., to Developers.
 
-### Requirements
+## Apply Now
+
+Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
+
+## Requirements
 
   * Enthusiasm for maps
   * Good oral and written English
@@ -15,7 +19,7 @@ The Maintainer Native Role takes care of MapLibre GL Native. Maintainers track t
     * Issue triage
  * C++
 
-### Good to Have
+## Good to Have
 
   * Cmake
   * iOS app development
@@ -27,7 +31,7 @@ The Maintainer Native Role takes care of MapLibre GL Native. Maintainers track t
   * Metal
   * Vulkan
 
-### Responsibilities
+## Responsibilities
 
   * Triage issues
   * Review pull requests
