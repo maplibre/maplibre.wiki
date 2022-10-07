@@ -1,0 +1,38 @@
+## Maintainer Web Role
+
+The Maintainer Web Role takes care of MapLibre GL JS. Maintainers track their time and invoice monthly based on an agreed hourly rate. Maintainers focus on maintenance and leave code development to others, e.g., to Developers.
+
+### Requirements
+
+  * Enthusiasm for maps
+  * Good oral and written English
+  * Good self-management
+  * Experienced in 
+    * Open-source
+    * GitHub
+    * Software development
+    * Code review
+    * Issue triage
+  * JavaScript or TypeScript
+
+### Good to Have
+
+  * Rollup
+  * NPM
+  * WebGL
+
+### Responsibilities
+
+  * Triage issues
+  * Review pull requests
+  * Organize review of pull requests
+  * Write and maintain documentation
+  * Automate releases with pipelines
+  * Handle security vulnerabilities
+  * Manage continuous integration
+  * Fix critical bugs
+  * Increase test coverage
+  * Verify and improve performance
+  * Reduce code duplication
+  * Update dependencies
+  * Support [Bounty System](https://github.com/maplibre/maplibre/wiki/Bounty-System)
