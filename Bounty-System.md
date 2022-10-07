@@ -10,15 +10,15 @@ The community gives feedback on a high level about which categories of Bounties 
 
 ### Governing Board
 
-The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to individual categories, taking into account the feedback from the community. It is the task of the [Coordinator](https://github.com/maplibre/maplibre/wiki/Paid-Roles#coordinator-role) to draft a budget for allocation of Bounty resources to categories such that the Governing Board has a basis for discussion.
+The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to individual categories, taking into account the feedback from the community. It is the task of the [Coordinator](https://github.com/maplibre/maplibre/wiki/Coordinator-Role) to draft a budget for allocation of Bounty resources to categories such that the Governing Board has a basis for discussion.
 
 ### Coordinator and Maintainers
 
-The [Maintainers](https://github.com/maplibre/maplibre/wiki/Paid-Roles#maintainer-role) draft the allocation of resources within a category to individual Bounties. This allocation within the categories gets approved by the Coordinator. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
+The Maintainers for [Native](https://github.com/maplibre/maplibre/wiki/Maintainer-Native-Role) and [Web](https://github.com/maplibre/maplibre/wiki/Maintainer-Web-Role) draft the allocation of resources within a category to individual Bounties. This allocation within the categories gets approved by the Coordinator. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
 
 ### Developers
 
-[Developers](https://github.com/maplibre/maplibre/wiki/Paid-Roles#developer-role) can search the GitHub Issues for Bounties and if they find one that is interesting to them, they can apply to it by asking to get the Bounty assigned to them. The Maintainers make a recommendation on the assignment to the Coordinator who will decide on the assignment.
+[Developers](https://github.com/maplibre/maplibre/wiki/Developer-Role) can search the GitHub Issues for Bounties and if they find one that is interesting to them, they can apply to it by asking to get the Bounty assigned to them. The Maintainers make a recommendation on the assignment to the Coordinator who will decide on the assignment.
 
 Maintainers are tracking the progress of Developers working on Bounties. Once a Bounty is completed, the Maintainers make a recommendation to the Coordinator that the cash prize should be paid out and the Coordinator has to approve the payment.
 
