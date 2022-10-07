@@ -1,0 +1,7 @@
+## Developer Role
+
+Developers work on [Bounties](https://github.com/maplibre/maplibre/wiki/Bounty-System), i.e., on tasks with a predefined compensation and scope. Developers do not need to track time, instead, they invoice the Bounties they completed.
+
+People interested in working on Bounties should apply to the Developer role. Once they are in the pool of Developers, they can show interest to work on specific Bounties. The Maintainers and Coordinator handle the assignment of Bounties to interested Developers based on their skills.
+
+The requirements and responsibilities depend on the specific Bounty a person works on. Feel free to apply to the Developer role even if you are not an expert in map rendering.
