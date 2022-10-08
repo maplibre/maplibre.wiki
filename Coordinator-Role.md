@@ -2,9 +2,9 @@
 
 The Coordinator role takes care of management tasks in the MapLibre Organization and is the primary point of contact for our sponsors. The Coordinator tracks their time and invoices monthly based on an agreed hourly rate.
 
-## Apply Now
+## Current Role Holder
 
-Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
+Oliver Wipfli
 
 ## Requirements
 
