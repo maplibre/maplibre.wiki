@@ -14,11 +14,13 @@ The coordinator reviews the application and checks if the profile of the candida
 
 The coordinator makes a 15 minutes intro call with the candidate to check their English level, motivation, and availability.
 
-### Technical Interview
+### Technical Interviews
 
-The candidate is interviewed by an engineer for 45 minutes on topics related to the technologies used in MapLibre GL Native or MapLibre GL JS. The engineer acting as interviewer might be a Governing Board member or might work for one of our sponsors. Note that the interviewers will act as members of the MapLibre community and will not represent their employers.
+We do 2 technical interviews each being 40 minutes long. By doing 2 technical interviews, we aim to reduce biases and hope to get a more accurate picture of a candidate.
 
-The technical interview should check that the candidate has the ability to cover the responsibilities of the role the apply to. See the responsibilities for [native](https://github.com/maplibre/maplibre/wiki/Maintainer-Native-Role#responsibilities) and [web](https://github.com/maplibre/maplibre/wiki/Maintainer-Web-Role#responsibilities).
+In the technical interview, the candidate meets an engineer and they talk about topics related to the technologies used in MapLibre GL Native or MapLibre GL JS. The engineer acting as interviewer might be a Governing Board member or might work for one of our sponsors. Note that the interviewers will act as members of the MapLibre community and will not represent their employers.
+
+The goal of the technical interviews is to find out if a candidate has the technical skills to act as a Maintainer, or when certain skills are missing, is interested in learning new things and has an open mind.
 
 ### Board Interview
 
