@@ -59,4 +59,12 @@ The deal was closed and the company sponsored us.
 
 The company decided to not sponsor us.
 
+## Meetings
+
+Whenever we have a meeting with a person, we log the meeting and associate it with the contacts who attended the meeting (also MapLibre Governing Board members), and also associate the meeting with the respective Deal.
+
+## E-Mails
+
+Whenever we send a person an email related to a sponsorship deal, we log the email in hubspot and associate it with the contacts and the deal involved.
+
 
