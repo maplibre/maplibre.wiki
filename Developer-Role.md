@@ -17,3 +17,4 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Thibault Durand](https://github.com/tdurand)
+- [Vinayak Kulkarni](https://github.com/vinayakkulkarni)
