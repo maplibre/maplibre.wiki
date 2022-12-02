@@ -12,4 +12,8 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 ## Current Role Holders (Developer Pool)
 
+- [Cuong Nguyen](https://github.com/manhcuongincusar1)
+- [Harel Mazor](https://github.com/HarelM)
+- [Justas Brazauskas](https://github.com/jutaz)
+- [Paweł Fertyk](https://github.com/pfertyk/)
 - [Thibault Durand](https://github.com/tdurand)
