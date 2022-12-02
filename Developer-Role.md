@@ -9,3 +9,7 @@ The requirements and responsibilities depend on the specific Bounty a person wor
 ## Apply Now
 
 Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
+
+## Current Role Holders (Developer Pool)
+
+- Add people here...
