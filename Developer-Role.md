@@ -12,4 +12,4 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 ## Current Role Holders (Developer Pool)
 
-- Add people here...
+- [Thibault Durand](https://github.com/tdurand)
