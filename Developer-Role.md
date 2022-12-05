@@ -19,3 +19,4 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Thibault Durand](https://github.com/tdurand)
 - [Vinayak Kulkarni](https://github.com/vinayakkulkarni)
+- [Xiaoming Fu](https://github.com/xiaomingfu)
