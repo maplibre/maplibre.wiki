@@ -16,6 +16,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Harel Mazor](https://github.com/HarelM)
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
 - [Justas Brazauskas](https://github.com/jutaz)
+- [Kacper Goliński](https://github.com/caspg)
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Sovas Tiwari](https://github.com/subashtiwari1010)
 - [Thibault Durand](https://github.com/tdurand)
