@@ -14,6 +14,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 - [Cuong Nguyen](https://github.com/manhcuongincusar1)
 - [Harel Mazor](https://github.com/HarelM)
+- [Iván Sánchez Ortega](https://github.com/IvanSanchez)
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Thibault Durand](https://github.com/tdurand)
