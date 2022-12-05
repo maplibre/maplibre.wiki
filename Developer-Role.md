@@ -17,6 +17,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Paweł Fertyk](https://github.com/pfertyk/)
+- [Sovas Tiwari](https://github.com/subashtiwari1010)
 - [Thibault Durand](https://github.com/tdurand)
 - [Vinayak Kulkarni](https://github.com/vinayakkulkarni)
 - [Xiaoming Fu](https://github.com/xiaomingfu)
