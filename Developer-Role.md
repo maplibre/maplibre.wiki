@@ -20,5 +20,6 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Sovas Tiwari](https://github.com/subashtiwari1010)
 - [Thibault Durand](https://github.com/tdurand)
+- [Vincent Cui](https://github.com/Vincent-Cui)
 - [Vinayak Kulkarni](https://github.com/vinayakkulkarni)
 - [Xiaoming Fu](https://github.com/xiaomingfu)
