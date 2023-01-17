@@ -17,7 +17,7 @@ Time Tracking is required for work in the Coordinator and Maintainer roles. We u
 * Research and Learning (not research and development, this is about learning new technologies and getting familiar with the code base)
 * Meetings
 
-When working on something which has a GitHub ticket, use the Issue number and title in the description of a work item. There is a clockify browser extension which allows you to easily copy the ticket number into the work item description.
+When working on something for an extended period of time which has a GitHub ticket, use the Issue number and title in the description of a work item. There is a clockify browser extension which allows you to easily copy the ticket number into the work item description.
 
 ## Work Item Description
 
