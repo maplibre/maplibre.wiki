@@ -11,8 +11,7 @@ Time Tracking is required for work in the Coordinator and Maintainer roles. We u
 
 * GitHub Automation
 * Documentation
-* GitHub Issues (triage)
-* GitHub Pull Requests (review)
+* GitHub Issues, Pull Requests, Discussions
 * Maintainer Development Tasks (fixing bugs, reducing code duplication, cleanups)
 * Research and Learning (not research and development, this is about learning new technologies and getting familiar with the code base)
 * Meetings
