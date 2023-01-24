@@ -33,5 +33,5 @@ The Coordinator can also work on Bounties. In this case, a Governing Board membe
 The Bounty System has the following Bounty sizes:
 
 * `Bounty Size S`: Small Bounty, USD 100
-* `Bounty Size M`: Medium Bounty, USD 200
+* `Bounty Size M`: Medium Bounty, USD 250
 * `Bounty Size L`: Large Bounty, USD 500
