@@ -27,3 +27,11 @@ Maintainers are tracking the progress of Developers working on Bounties. Once a 
 Maintainers can work on Bounties. In this case, the Coordinator can ask other Maintainers or people from the community if the deliverables are met and the quality of the contribution was sufficient.
 
 The Coordinator can also work on Bounties. In this case, a Governing Board member takes over the coordination role for the Bounty in question.
+
+## Bounty Sizes
+
+The Bounty System has the following Bounty sizes:
+
+* `Bounty Size S`: Small Bounty, USD 100
+* `Bounty Size M`: Medium Bounty, USD 200
+* `Bounty Size L`: Large Bounty, USD 500
