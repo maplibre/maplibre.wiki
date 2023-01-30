@@ -6,6 +6,10 @@ The Maintainer Web Role takes care of MapLibre GL JS. Maintainers track their ti
 
 Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
 
+## Current Role Holder
+
+  * [Harel Mazor](https://github.com/HarelM)
+
 ## Requirements
 
   * Enthusiasm for maps
