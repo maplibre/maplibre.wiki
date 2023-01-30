@@ -4,7 +4,7 @@ The Coordinator role takes care of management tasks in the MapLibre Organization
 
 ## Current Role Holder
 
-Until May 2023, Oliver Wipfli will act as MapLibre's Coordinator. Then, his availability will drop and we are already now looking for a person who can help with Coordination tasks starting from May 2023.
+  * [Oliver Wipfli](https://github.com/wipfli)
 
 ## Requirements
 
