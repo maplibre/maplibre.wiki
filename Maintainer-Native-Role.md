@@ -6,6 +6,11 @@ The Maintainer Native Role takes care of MapLibre GL Native. Maintainers track t
 
 Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
 
+## Current Role Holders
+
+  * [Bart Louwers](https://github.com/louwers)
+  * [Ovidiu Voda](https://github.com/ovivoda)
+
 ## Requirements
 
   * Enthusiasm for maps
