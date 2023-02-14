@@ -18,6 +18,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Kacper Goliński](https://github.com/caspg)
 - [Krishna Lodha](https://github.com/krishnaglodha)
+- [Lasana Murray](https://github.com/metasansana)
 - [Paweł Fertyk](https://github.com/pfertyk/)
 - [Sovas Tiwari](https://github.com/subashtiwari1010)
 - [Thibault Durand](https://github.com/tdurand)
