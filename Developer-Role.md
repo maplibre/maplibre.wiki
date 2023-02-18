@@ -12,6 +12,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 ## Current Role Holders (Developer Pool)
 
+- [Aidan Hendrickson](https://github.com/SnailBones)
 - [Cuong Nguyen](https://github.com/manhcuongincusar1)
 - [Dan Krol](https://github.com/orblivion/)
 - [Fynn Godau](https://github.com/fynngodau)
