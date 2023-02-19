@@ -18,6 +18,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Fynn Godau](https://github.com/fynngodau)
 - [Harel Mazor](https://github.com/HarelM)
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
+- [Jashanpreet Singh](https://github.com/jashanbhullar)
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Kacper Goliński](https://github.com/caspg)
 - [Krishna Lodha](https://github.com/krishnaglodha)
