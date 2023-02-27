@@ -15,6 +15,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Aidan Hendrickson](https://github.com/SnailBones)
 - [Cuong Nguyen](https://github.com/manhcuongincusar1)
 - [Dan Krol](https://github.com/orblivion/)
+- [Dinesh Bhattarai](https://github.com/dineshdb/)
 - [Fynn Godau](https://github.com/fynngodau)
 - [Harel Mazor](https://github.com/HarelM)
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
