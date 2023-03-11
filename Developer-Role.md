@@ -17,6 +17,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Dan Krol](https://github.com/orblivion/)
 - [Dinesh Bhattarai](https://github.com/dineshdb/)
 - [Fynn Godau](https://github.com/fynngodau)
+- [Hai Nguyen](https://github.com/hami9x)
 - [Harel Mazor](https://github.com/HarelM)
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
 - [Jashanpreet Singh](https://github.com/jashanbhullar)
