@@ -35,6 +35,8 @@ The Bounty System has the following Bounty sizes:
 * `Bounty Size S`: Small Bounty, USD 100
 * `Bounty Size M`: Medium Bounty, USD 250
 * `Bounty Size L`: Large Bounty, USD 500
+* `Bounty Size XL`: Large Bounty, USD 1,000
+* `Bounty Size XXL`: Large Bounty, USD 3,000
 
 ## Find Bounties
 
