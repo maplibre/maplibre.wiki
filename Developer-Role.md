@@ -21,6 +21,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 - [Hai Nguyen](https://github.com/hami9x)
 - [Harel Mazor](https://github.com/HarelM)
 - [Iván Sánchez Ortega](https://github.com/IvanSanchez)
+- [Javier Rivasés](https://github.com/neocaos)
 - [Jashanpreet Singh](https://github.com/jashanbhullar)
 - [Justas Brazauskas](https://github.com/jutaz)
 - [Kacper Goliński](https://github.com/caspg)
