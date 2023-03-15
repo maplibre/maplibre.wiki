@@ -12,25 +12,27 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 ## Current Role Holders (Developer Pool)
 
-- [Ali Guvenaltin](https://github.com/Alistoteless)
-- [Aidan Hendrickson](https://github.com/SnailBones)
-- [Cuong Nguyen](https://github.com/manhcuongincusar1)
-- [Dan Krol](https://github.com/orblivion/)
-- [Dinesh Bhattarai](https://github.com/dineshdb/)
-- [Fynn Godau](https://github.com/fynngodau)
-- [Hai Nguyen](https://github.com/hami9x)
-- [Harel Mazor](https://github.com/HarelM)
-- [Iván Sánchez Ortega](https://github.com/IvanSanchez)
-- [Javier Rivasés](https://github.com/neocaos)
-- [Jashanpreet Singh](https://github.com/jashanbhullar)
-- [Justas Brazauskas](https://github.com/jutaz)
-- [Kacper Goliński](https://github.com/caspg)
-- [Krishna Lodha](https://github.com/krishnaglodha)
-- [Lasana Murray](https://github.com/metasansana)
-- [Paweł Fertyk](https://github.com/pfertyk/)
-- [Sovas Tiwari](https://github.com/subashtiwari1010)
-- [Thibault Durand](https://github.com/tdurand)
-- [Victor Tempranova](https://github.com/tempranova)
-- [Vincent Cui](https://github.com/Vincent-Cui)
-- [Vinayak Kulkarni](https://github.com/vinayakkulkarni)
-- [Xiaoming Fu](https://github.com/xiaomingfu)
+|Name|Total Bounties earned|
+|---|---|
+|[Ali Guvenaltin](https://github.com/Alistoteless)| USD 0 |
+|[Aidan Hendrickson](https://github.com/SnailBones)| USD 100 |
+|[Cuong Nguyen](https://github.com/manhcuongincusar1)| USD 0 |
+|[Dan Krol](https://github.com/orblivion/)| USD 0 |
+|[Dinesh Bhattarai](https://github.com/dineshdb/)| USD 0 |
+|[Fynn Godau](https://github.com/fynngodau)| USD 0 |
+|[Hai Nguyen](https://github.com/hami9x)| USD 0 |
+|[Harel Mazor](https://github.com/HarelM)| USD 0 |
+|[Iván Sánchez Ortega](https://github.com/IvanSanchez)| USD 0 |
+|[Javier Rivasés](https://github.com/neocaos)| USD 0 |
+|[Jashanpreet Singh](https://github.com/jashanbhullar)| USD 0 |
+|[Justas Brazauskas](https://github.com/jutaz)| USD 0 |
+|[Kacper Goliński](https://github.com/caspg)| USD 0 |
+|[Krishna Lodha](https://github.com/krishnaglodha)| USD 0 |
+|[Lasana Murray](https://github.com/metasansana)| USD 0 |
+|[Paweł Fertyk](https://github.com/pfertyk/)| USD 0 |
+|[Sovas Tiwari](https://github.com/subashtiwari1010)| USD 0 |
+|[Thibault Durand](https://github.com/tdurand)| USD 0 |
+|[Victor Tempranova](https://github.com/tempranova)| USD 100 |
+|[Vincent Cui](https://github.com/Vincent-Cui)| USD 0 |
+|[Vinayak Kulkarni](https://github.com/vinayakkulkarni)| USD 0 |
+|[Xiaoming Fu](https://github.com/xiaomingfu)| USD 0 |
