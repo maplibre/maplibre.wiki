@@ -18,6 +18,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Aidan Hendrickson](https://github.com/SnailBones)| USD 100 |
 |[Cuong Nguyen](https://github.com/manhcuongincusar1)| USD 0 |
 |[Dan Krol](https://github.com/orblivion/)| USD 0 |
+|[David Martínez Cervantes](https://github.com/davidmacer)| USD 0 |
 |[Dinesh Bhattarai](https://github.com/dineshdb/)| USD 0 |
 |[Fynn Godau](https://github.com/fynngodau)| USD 0 |
 |[Hai Nguyen](https://github.com/hami9x)| USD 0 |
