@@ -6,3 +6,4 @@
 * Ask for preference regarding projects on roadmap.
 * Add person to developer pool on github wiki.
 * Set hubspot status "Is Applicant" from "yes" to "no".
+* Add hubspot note "add to dev pool".
