@@ -31,6 +31,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Kacper Goliński](https://github.com/caspg)| USD 0 |
 |[Krishna Lodha](https://github.com/krishnaglodha)| USD 0 |
 |[Lasana Murray](https://github.com/metasansana)| USD 0 |
+|[Muhammad Umair](https://github.com/mumairr)| USD 0 |
 |[Paweł Fertyk](https://github.com/pfertyk/)| USD 0 |
 |[Sovas Tiwari](https://github.com/subashtiwari1010)| USD 0 |
 |[Thibault Durand](https://github.com/tdurand)| USD 0 |
