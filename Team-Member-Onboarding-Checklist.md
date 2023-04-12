@@ -1,4 +1,4 @@
-When a new person starts in the Maintainer Role, make sure to do the following for the onboarding:
+When a new person starts, make sure to do the following for the onboarding:
 
 * time tracking setup in clockify
 * give instructions how to do time tracking -> https://github.com/maplibre/maplibre/wiki/Time-Tracking
