@@ -27,37 +27,13 @@ Make sure to included the "Amount" of a deal even if it is unclear at the beginn
 
 ## Stages
 
-### Not Contacted
-
-A potential company that might be interested in sponsoring MapLibre, but we have never had direct contact with them.
-
-### Contacted
-
-A company that we contacted and know somebody who works there.
-
-### Qualified
-
-A company we have shared the sponsorship documents with and they are interested in moving forward.
-
-### Renewal
-
-A company which previously sponsored us and we have to make sure that they can renew their donation after one year.
-
-### Negotiation
-
-A company which really wants to sponsor us and they are figuring out the last details. We do not have much to negotiate actually, we just need to make sure that progress is not blocked by us.
-
-### On-Hold
-
-The deal is blocked by a problem on our side. We need to act to move things forward.
-
-### Closed
-
-The deal was closed and the company sponsored us.
-
-### Lost
-
-The company decided to not sponsor us.
+* Suspects: Companies you think want to hear from you
+* Prospects: Enough research to know they do want to hear from you
+* Contact made: You have spoken to/texted with someone
+* Intro: An introduction meeting has been scheduled
+* Follow up: You have followed up directly (expect to do this A LOT)
+* Closed: Deal was closed and a new sponsor was won
+* Lost: Deal was lost and no new sponsor was won
 
 ## Meetings
 
