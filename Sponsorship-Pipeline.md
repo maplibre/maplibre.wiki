@@ -30,7 +30,7 @@ Make sure to included the "Amount" of a deal even if it is unclear at the beginn
 * Suspects: Companies you think want to hear from you
 * Prospects: Enough research to know they do want to hear from you
 * Contact made: You have spoken to/texted with someone
-* Intro: An introduction meeting has been scheduled
+* Intro scheduled: An introduction meeting has been scheduled
 * Follow up: You have followed up directly (expect to do this A LOT)
 * Closed: Deal was closed and a new sponsor was won
 * Lost: Deal was lost and no new sponsor was won
