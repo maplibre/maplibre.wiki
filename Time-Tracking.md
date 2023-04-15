@@ -30,4 +30,5 @@ For now we created two tags:
 * Qt
 
 If a task is related to the [Metal](https://github.com/orgs/maplibre/projects/8/) project please use `Metal` tag
+
 If a task is related to the **Qt repo split** project please use `Qt` tag
