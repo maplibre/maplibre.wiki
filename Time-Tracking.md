@@ -21,3 +21,13 @@ When working on something for an extended period of time which has a GitHub tick
 ## Work Item Description
 
 Put a topic in the work item description which we can use in the quarterly reports on what has been worked on. Reuse topics.
+
+## Project tag
+
+For now we created two tags: 
+
+* Metal 
+* Qt
+
+If a task is related to the [Metal](https://github.com/orgs/maplibre/projects/8/) project please use `Metal` tag
+If a task is related to the **Qt repo split** project please use `Qt` tag
