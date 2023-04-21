@@ -12,11 +12,15 @@ The community gives feedback on a high level about which categories of Bounties 
 
 The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to [Bounty Directions](https://github.com/maplibre/maplibre/discussions?discussions_q=is%3Aopen+label%3Aroadmap-in-progress) taking into account the feedback from the community.
 
-The amounts allocated to Bounty Directions can be seen pre-approved budgets. If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction. The request should contain an offer stating what deliverables would be done for what cost.
+The amounts allocated to Bounty Directions can be seen pre-approved budgets. If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction. 
 
-### Coordinator and Maintainers
+### Maintainers
 
-The Maintainers for [Native](https://github.com/maplibre/maplibre/wiki/Maintainer-Native-Role) and [Web](https://github.com/maplibre/maplibre/wiki/Maintainer-Web-Role) draft the allocation of resources within a category to individual Bounties. This allocation within the categories gets approved by the Coordinator. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
+The Maintainers for [Native](https://github.com/maplibre/maplibre/wiki/Maintainer-Native-Role) and [Web](https://github.com/maplibre/maplibre/wiki/Maintainer-Web-Role) are responsible for the allocation of resources within a Bounty Direction to individual Bounties. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
+
+Maintainers shall not increase the scope of a Bounty ticket once somebody has started working on it. If more work is required, new Bounty tickets should be created instead.
+
+Pay for designs: Maintainers are encouraged to make Bounty tickets for designs. The deliverable of a design Bounty is not the actual implementation, but simply the research work and design document for an implementation. Follow-up Bounty tickets can issued for the implementation. By paying for designs, we create an incentive for Developers to thoroughly think through the implementation and align the strategy with the Maintainers.
 
 ### Developers
 
