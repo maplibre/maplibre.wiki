@@ -28,7 +28,7 @@ Pay for designs: Maintainers are encouraged to make Bounty tickets for designs. 
 
 Maintainers are tracking the progress of Developers working on Bounties. Once a Bounty is completed, the Maintainers make a recommendation to the Coordinator that the cash prize should be paid out and the Coordinator has to approve the payment.
 
-Discussions about the scope of work and the compensation have to happen prior to claiming a Bounty. We encourage to use private communication channels like Slack in particular to negotiate compensation. Once a Developer asks to get assigned to a ticket, we assume that they accepting the scope of work and the compensation. After a Developer has been assigned to a ticket, the Bounty size cannot be changed anymore.
+Discussions about the scope of work and the compensation have to happen prior to claiming a Bounty. We encourage to use private communication channels like Slack in particular to negotiate compensation. Once a Developer asks to get assigned to a ticket, we assume that they are accepting the scope of work and the compensation. After a Developer has been assigned to a ticket, the Bounty size cannot be changed anymore.
 
 If a Developer finds that a Bounty ticket is more work than anticipated, they can ask for a reduction of scope of the original ticket or ask for follow up tickets for new work which has appeared along the way. However, the compensation of a ticket cannot be increased once a Developer has started working on it.
 
