@@ -4,6 +4,8 @@ The MapLibre Organization incentivizes with a Bounty System contributions in dir
 
 Bounties are tasks on which people can work to earn a cash prize. The scope and deliverable of a Bounty are defined in advance.
 
+For a step-by-step guide about how to contribute to MapLibre Bounties, see https://maplibre.org/roadmap/step-by-step-bounties-guide/
+
 ### Community
 
 The community gives feedback on a high level about which categories of Bounties are most important to them. Examples for categories could be custom coordinate system support in MapLibre GL JS or improved documentation in MapLibre GL Native.
