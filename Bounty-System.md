@@ -10,7 +10,9 @@ The community gives feedback on a high level about which categories of Bounties 
 
 ### Governing Board
 
-The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to individual categories, taking into account the feedback from the community. It is the task of the [Coordinator](https://github.com/maplibre/maplibre/wiki/Coordinator-Role) to draft a budget for allocation of Bounty resources to categories such that the Governing Board has a basis for discussion.
+The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to [Bounty Directions](https://github.com/maplibre/maplibre/discussions?discussions_q=is%3Aopen+label%3Aroadmap-in-progress) taking into account the feedback from the community.
+
+The amounts allocated to Bounty Directions can be seen pre-approved budgets. If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction. The request should contain an offer stating what deliverables would be done for what cost.
 
 ### Coordinator and Maintainers
 
