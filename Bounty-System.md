@@ -14,7 +14,7 @@ The community gives feedback on a high level about which categories of Bounties 
 
 The MapLibre Governing Board decides how to allocate the available earmarked Bounty resources from the MapLibre Sponsorship Program to [Bounty Directions](https://github.com/maplibre/maplibre/issues?q=is%3Aissue+is%3Aopen+label%3A%22bounty+direction%22) taking into account the feedback from the community.
 
-The amounts allocated to Bounty Directions can be seen pre-approved budgets. If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction. 
+The amounts allocated to Bounty Directions are pre-approved budgets. If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction. 
 
 ### Maintainers
 
