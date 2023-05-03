@@ -34,6 +34,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Manish Kumar](https://github.com/manishhansal)| USD 0 |
 |[Muhammad Umair](https://github.com/mumairr)| USD 0 |
 |[Paweł Fertyk](https://github.com/pfertyk/)| USD 0 |
+|[Sachin Jadhav](https://github.com/sachie026)| USD 0 |
 |[Sovas Tiwari](https://github.com/subashtiwari1010)| USD 0 |
 |[Thibault Durand](https://github.com/tdurand)| USD 0 |
 |[Victor Tempranova](https://github.com/tempranova)| USD 100 |
