@@ -16,6 +16,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |---|---|
 |[Ali Guvenaltin](https://github.com/Alistoteless)| USD 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| USD 100 |
+|[Chin Fan](https://github.com/typebrook)| USD 0 |
 |[Cuong Nguyen](https://github.com/manhcuongincusar1)| USD 0 |
 |[Dan Krol](https://github.com/orblivion/)| USD 0 |
 |[David Martínez Cervantes](https://github.com/davidmacer)| USD 0 |
