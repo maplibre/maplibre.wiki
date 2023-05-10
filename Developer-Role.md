@@ -12,7 +12,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 ## Current Role Holders (Developer Pool)
 
-|Name|Total Bounties earned|
+|Name|Total Bounties earned (💲)|
 |---|---|
 |[Ali Guvenaltin](https://github.com/Alistoteless)| USD 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| USD 100 |
