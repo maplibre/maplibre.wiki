@@ -14,31 +14,31 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 |Name|Total Bounties earned ($)|
 |---|---|
-|[Ali Guvenaltin](https://github.com/Alistoteless)| USD 0 |
-|[Aidan Hendrickson](https://github.com/SnailBones)| USD 100 |
-|[Chin Fan](https://github.com/typebrook)| USD 0 |
-|[Cuong Nguyen](https://github.com/manhcuongincusar1)| USD 0 |
-|[Dan Krol](https://github.com/orblivion/)| USD 0 |
-|[David Martínez Cervantes](https://github.com/davidmacer)| USD 0 |
-|[Dinesh Bhattarai](https://github.com/dineshdb/)| USD 0 |
-|[Dinh Loc Nguyen](https://github.com/michael-loc009)| USD 100 |
-|[Fynn Godau](https://github.com/fynngodau)| USD 0 |
-|[Hai Nguyen](https://github.com/hami9x)| USD 0 |
-|[Harel Mazor](https://github.com/HarelM)| USD 0 |
-|[Iván Sánchez Ortega](https://github.com/IvanSanchez)| USD 0 |
-|[Javier Rivasés](https://github.com/neocaos)| USD 0 |
-|[Jashanpreet Singh](https://github.com/jashanbhullar)| USD 0 |
-|[Justas Brazauskas](https://github.com/jutaz)| USD 0 |
-|[Kacper Goliński](https://github.com/caspg)| USD 0 |
-|[Krishna Lodha](https://github.com/krishnaglodha)| USD 0 |
-|[Lasana Murray](https://github.com/metasansana)| USD 0 |
-|[Manish Kumar](https://github.com/manishhansal)| USD 0 |
-|[Muhammad Umair](https://github.com/mumairr)| USD 0 |
-|[Paweł Fertyk](https://github.com/pfertyk/)| USD 0 |
-|[Sachin Jadhav](https://github.com/sachie026)| USD 0 |
-|[Sovas Tiwari](https://github.com/subashtiwari1010)| USD 0 |
-|[Thibault Durand](https://github.com/tdurand)| USD 0 |
-|[Victor Tempranova](https://github.com/tempranova)| USD 100 |
-|[Vincent Cui](https://github.com/Vincent-Cui)| USD 0 |
-|[Vinayak Kulkarni](https://github.com/vinayakkulkarni)| USD 0 |
-|[Xiaoming Fu](https://github.com/xiaomingfu)| USD 0 |
+|[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
+|[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
+|[Chin Fan](https://github.com/typebrook)| 0 |
+|[Cuong Nguyen](https://github.com/manhcuongincusar1)| 0 |
+|[Dan Krol](https://github.com/orblivion/)| 0 |
+|[David Martínez Cervantes](https://github.com/davidmacer)| 0 |
+|[Dinesh Bhattarai](https://github.com/dineshdb/)| 0 |
+|[Dinh Loc Nguyen](https://github.com/michael-loc009)| 100 |
+|[Fynn Godau](https://github.com/fynngodau)| 0 |
+|[Hai Nguyen](https://github.com/hami9x)| 0 |
+|[Harel Mazor](https://github.com/HarelM)| 0 |
+|[Iván Sánchez Ortega](https://github.com/IvanSanchez)| 0 |
+|[Javier Rivasés](https://github.com/neocaos)| 0 |
+|[Jashanpreet Singh](https://github.com/jashanbhullar)| 0 |
+|[Justas Brazauskas](https://github.com/jutaz)| 0 |
+|[Kacper Goliński](https://github.com/caspg)| 0 |
+|[Krishna Lodha](https://github.com/krishnaglodha)| 0 |
+|[Lasana Murray](https://github.com/metasansana)| 0 |
+|[Manish Kumar](https://github.com/manishhansal)| 0 |
+|[Muhammad Umair](https://github.com/mumairr)| 0 |
+|[Paweł Fertyk](https://github.com/pfertyk/)| 0 |
+|[Sachin Jadhav](https://github.com/sachie026)| 0 |
+|[Sovas Tiwari](https://github.com/subashtiwari1010)| 0 |
+|[Thibault Durand](https://github.com/tdurand)| 0 |
+|[Victor Tempranova](https://github.com/tempranova)| 100 |
+|[Vincent Cui](https://github.com/Vincent-Cui)| 0 |
+|[Vinayak Kulkarni](https://github.com/vinayakkulkarni)| 0 |
+|[Xiaoming Fu](https://github.com/xiaomingfu)| 0 |
