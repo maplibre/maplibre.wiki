@@ -17,7 +17,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
 |[Chin Fan](https://github.com/typebrook)| 0 |
-|[Cuong Nguyen](https://github.com/manhcuongincusar1)| 0 |
+|[Cuong Nguyen](https://github.com/manhcuongincusar1)| 250 |
 |[Dan Krol](https://github.com/orblivion/)| 0 |
 |[David Martínez Cervantes](https://github.com/davidmacer)| 0 |
 |[Dinesh Bhattarai](https://github.com/dineshdb/)| 0 |
