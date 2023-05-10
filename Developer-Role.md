@@ -38,7 +38,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Sachin Jadhav](https://github.com/sachie026)| 0 |
 |[Sovas Tiwari](https://github.com/subashtiwari1010)| 0 |
 |[Thibault Durand](https://github.com/tdurand)| 0 |
-|[Victor Tempranova](https://github.com/tempranova)| 100 |
+|[Victor Tempranova](https://github.com/tempranova)| 350 |
 |[Vincent Cui](https://github.com/Vincent-Cui)| 0 |
 |[Vinayak Kulkarni](https://github.com/vinayakkulkarni)| 0 |
 |[Xiaoming Fu](https://github.com/xiaomingfu)| 0 |
