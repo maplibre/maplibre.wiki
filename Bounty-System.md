@@ -66,4 +66,28 @@ TBA
 
 ## Bounty Direction Suggestion
 
-TBA
+ompany Pool Form:
+
+|Bounty Direction Suggestion||
+|---|---|
+|Company Name||
+|IBAN/SWIFT||
+|Contact Person Name||
+|Contact Person E-Mail||
+|Bounty Direction Name||
+|Detailed Description of Bounty Direction||
+|Goals||
+|Requested Budget in Dollar ($)||
+
+Individual Developer Pool Form:
+
+|Bounty Direction Suggestion||
+|---|---|
+|Full Name||
+|GitHub Profile||
+|E-Mail||
+|IBAN/SWIFT||
+|Bounty Direction Name||
+|Detailed Description of Bounty Direction||
+|Goals||
+|Requested Budget in Dollar ($)||
