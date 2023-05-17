@@ -31,6 +31,7 @@ TBA
 |[Fynn Godau](https://github.com/fynngodau)| 0 |
 |[Hai Nguyen](https://github.com/hami9x)| 0 |
 |[Harel Mazor](https://github.com/HarelM)| 0 |
+|[Hsieh Chin Fan](https://github.com/typebrook)| 100 |
 |[Iván Sánchez Ortega](https://github.com/IvanSanchez)| 0 |
 |[Javier Rivasés](https://github.com/neocaos)| 0 |
 |[Jashanpreet Singh](https://github.com/jashanbhullar)| 0 |
