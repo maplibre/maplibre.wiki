@@ -66,10 +66,10 @@ TBA
 
 ## Bounty Direction Suggestion
 
-ompany Pool Form:
+Company Pool Form:
 
 |Bounty Direction Suggestion||
-|---|---|
+|:---|---|
 |Company Name||
 |IBAN/SWIFT||
 |Contact Person Name||
@@ -82,7 +82,7 @@ ompany Pool Form:
 Individual Developer Pool Form:
 
 |Bounty Direction Suggestion||
-|---|---|
+|:---|---|
 |Full Name||
 |GitHub Profile||
 |E-Mail||
