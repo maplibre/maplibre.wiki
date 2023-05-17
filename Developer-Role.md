@@ -10,6 +10,10 @@ The requirements and responsibilities depend on the specific Bounty a person wor
 
 Openings for the Role will be shown at [https://maplibre.org/jobs/](https://maplibre.org/jobs/). Apply with the form there if you are interested!
 
+## Current Role Holders (Company Pool)
+
+TBA
+
 ## Current Role Holders (Developer Pool)
 
 |Name|Total Bounties earned ($)|
