@@ -62,48 +62,8 @@ To make MapLibre as transparent as possible, we work with [OpenCollective](https
 
 ## Budget Increase
 
-Company Pool Form:
-
-|Company Name|---|
-|IBAN/SWIFT|---|
-|Contact Person Name|---|
-|Contact Person E-Mail|---|
-|Bounty Direction|---|
-|Link to Bounty Direction|---|
-|Detailed Description for Increase|---|
-|Goals|---|
-
-Individual Developer Pool Form:
-
-|Full Name|---|
-|GitHub Profile|---|
-|E-Mail|---|
-|IBAN/SWIFT|---|
-|Bounty Direction|---|
-|Link to Bounty Direction|---|
-|Detailed Description for Increase|---|
-|Goals|---|
+TBA
 
 ## Bounty Direction Suggestion
 
-Company Pool Form:
-
-|Company Name|---|
-|IBAN/SWIFT|---|
-|Contact Person Name|---|
-|Contact Person E-Mail|---|
-|Bounty Direction Name|---|
-|Detailed Description of Bounty Direction|---|
-|Goals|---|
-|Requested Budget in Dollar ($)|---|
-
-Individual Developer Pool Form:
-
-|Full Name|---|
-|GitHub Profile|---|
-|E-Mail|---|
-|IBAN/SWIFT|---|
-|Bounty Direction Name|---|
-|Detailed Description of Bounty Direction|---|
-|Goals|---|
-|Requested Budget in Dollar ($)|---|
+TBA
