@@ -20,7 +20,7 @@ TBA
 |---|---|
 |[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
-|[Astrid Günther](https://github.com/astridx)| 600 |
+|[Astrid Günther](https://github.com/astridx)| 0 |
 |[Birk Skyum](https://github.com/birkskyum)| 4500 |
 |[Chin Fan](https://github.com/typebrook)| 0 |
 |[Cuong Nguyen](https://github.com/manhcuongincusar1)| 250 |
@@ -44,7 +44,7 @@ TBA
 |[Paweł Fertyk](https://github.com/pfertyk/)| 0 |
 |[Sachin Jadhav](https://github.com/sachie026)| 0 |
 |[Sovas Tiwari](https://github.com/subashtiwari1010)| 0 |
-|[Tadej Novak](https://github.com/ntadej)| 400 |
+|[Tadej Novak](https://github.com/ntadej)| 0 |
 |[Thibault Durand](https://github.com/tdurand)| 0 |
 |[Victor Tempranova](https://github.com/tempranova)| 350 |
 |[Vincent Cui](https://github.com/Vincent-Cui)| 0 |
