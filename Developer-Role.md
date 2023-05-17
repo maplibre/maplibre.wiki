@@ -21,7 +21,7 @@ TBA
 |[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
 |[Astrid Günther](https://github.com/astridx)| 600 |
-|[Birk Skyum](https://github.com/birkskyum)| 2250 |
+|[Birk Skyum](https://github.com/birkskyum)| 4500 |
 |[Chin Fan](https://github.com/typebrook)| 0 |
 |[Cuong Nguyen](https://github.com/manhcuongincusar1)| 250 |
 |[Dan Krol](https://github.com/orblivion/)| 0 |
