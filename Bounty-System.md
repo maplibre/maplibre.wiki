@@ -54,4 +54,4 @@ The Bounty System has the following Bounty sizes:
 
 The Governing Board decides on Bounty Directions which get published as [GitHub Issues in maplibre/maplibre](https://github.com/maplibre/maplibre/issues?q=is%3Aissue+is%3Aopen+label%3A%22bounty+direction%22).
 
-Go to these Issues, pick a topic which interests you. In the Bounty Direction Issues, you will find links to individual Bounty tickets in the core repositories.
+Go to these Issues, and pick a topic that interests you. In the Bounty Direction Issues, you will find links to individual Bounty tickets in the core repositories.
