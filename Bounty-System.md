@@ -68,8 +68,8 @@ TBA
 
 Company Pool Form:
 
-|Bounty Direction Suggestion||
-|:---|---|
+|Bounty Direction Suggestion|Details|
+|:---|:---|
 |Company Name||
 |IBAN/SWIFT||
 |Contact Person Name||
@@ -81,8 +81,8 @@ Company Pool Form:
 
 Individual Developer Pool Form:
 
-|Bounty Direction Suggestion||
-|:---|---|
+|Bounty Direction Suggestion|Details|
+|:---|:---|
 |Full Name||
 |GitHub Profile||
 |E-Mail||
