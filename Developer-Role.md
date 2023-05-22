@@ -50,3 +50,4 @@ TBA
 |[Vincent Cui](https://github.com/Vincent-Cui)| 0 |
 |[Vinayak Kulkarni](https://github.com/vinayakkulkarni)| 0 |
 |[Xiaoming Fu](https://github.com/xiaomingfu)| 0 |
+|[Zeev Stadler](https://github.com/zstadler)| 0 |
