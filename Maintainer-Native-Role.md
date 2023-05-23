@@ -1,6 +1,6 @@
 # Maintainer Native Role
 
-The Maintainer Native Role takes care of MapLibre GL Native. Maintainers track their time and invoice monthly based on an agreed hourly rate. Maintainers focus on maintenance and leave code development to others, e.g., to Developers.
+The Maintainer Native Role takes care of MapLibre Native. Maintainers track their time and invoice monthly based on an agreed hourly rate. Maintainers focus on maintenance and leave code development to others, e.g., to Developers.
 
 ## Apply Now
 
