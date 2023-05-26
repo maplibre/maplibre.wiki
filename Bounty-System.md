@@ -54,11 +54,22 @@ The Bounty System has the following Bounty sizes:
 
 The Governing Board decides on Bounty Directions which get published as [GitHub Issues in maplibre/maplibre](https://github.com/maplibre/maplibre/issues?q=is%3Aissue+is%3Aopen+label%3A%22bounty+direction%22).
 
-Go to these Issues, and pick a topic that interests you. In the Bounty Direction Issues, you will find links to individual Bounty tickets in the core repositories.
+Go to these Issues, and pick a topic that interests you. In the Bounty Direction Issues, you will find links to individual Bounty tickets in the core repositories. Individuals as well as companies are allowed to work on them. 
 
-If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction with a **Budget Increase**. Also, we encourage everybody to come up with a **Bounty Direction Suggestion**. Fill out the forms below and send them to [everybody@maplibre.org](mailto:everybody@maplibre.org). We are very much looking forward to your input.
+If an individual or a company would like to work on a Bounty Direction but requires more funding, they can make a request to the Governing Board to increase the budget of a Bounty Direction with a **Budget Increase**. Also, we encourage everybody to come up with a **Bounty Direction Suggestion**. In all cases, please fill out the forms below and send them to [everybody@maplibre.org](mailto:everybody@maplibre.org). We are very much looking forward to your input.
 
 To make MapLibre as transparent as possible, we work with [OpenCollective](https://opencollective.com/maplibre), and would appreciate if you were using the same bank details in the following forms as you do in OpenCollective.
+
+## Bounty Direction (Ticket) - Company
+
+|Bounty Direction (Ticket)|Details|
+|:---|:---|
+|Company Name||
+|IBAN/SWIFT||
+|Contact Person Name||
+|Contact Person E-Mail||
+|Bounty Direction||
+|Link to Bounty Direction||
 
 ## Budget Increase
 
