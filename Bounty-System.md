@@ -64,7 +64,12 @@ To make MapLibre as transparent as possible, we work with [OpenCollective](https
 
 |Bounty Direction (Ticket)|Details|
 |:---|:---|
-|Company Name||
+|Company Legal Name||
+|Street||
+|Street Number||
+|ZIP Code||
+|City||
+|Country||
 |IBAN/SWIFT||
 |Contact Person Name||
 |Contact Person E-Mail||
@@ -77,7 +82,12 @@ Company Pool Form:
 
 |Budget Increase|Details|
 |:---|:---|
-|Company Name||
+|Company Legal Name||
+|Street||
+|Street Number||
+|ZIP Code||
+|City||
+|Country||
 |IBAN/SWIFT||
 |Contact Person Name||
 |Contact Person E-Mail||
@@ -105,8 +115,13 @@ Company Pool Form:
 
 |Bounty Direction Suggestion|Details|
 |:---|:---|
-|Company Name||
+|Company Legal Name||
 |IBAN/SWIFT||
+|Street||
+|Street Number||
+|ZIP Code||
+|City||
+|Country||
 |Contact Person Name||
 |Contact Person E-Mail||
 |Bounty Direction Name||
