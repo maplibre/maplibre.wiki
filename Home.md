@@ -1,1 +1,1 @@
-Welcome to the MapLibre '''wiki''' :maplibre:
+Welcome to the MapLibre wiki!
