@@ -6,3 +6,5 @@ The MapLibre Technical Steering Committee meets once per month. Make sure to tak
 * **Reminders Slack** - remind people about the meeting in Slack 2 days before and 2 hours before the meeting
 * **Take notes** - take notes during the meeting in Google Docs, write down list of attendees
 * **Publish notes** - convert Google Docs notes to markdown with [this extension](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607). Publish markdown in [MapLibre GitHub Discussions](https://github.com/maplibre/maplibre/discussions/categories/technical-steering-committee-meetings)
+
+The meeting is to be announced as "The MapLibre Technical Steering Committee Meeting - [month] [ordinal-number], [year] (MapLibre GL JS/MapLibre Native)".
