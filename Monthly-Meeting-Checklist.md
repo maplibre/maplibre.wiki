@@ -7,4 +7,4 @@ The MapLibre Technical Steering Committee meets once per month. Make sure to tak
 * **Take notes** - take notes during the meeting in Google Docs, write down list of attendees
 * **Publish notes** - convert Google Docs notes to markdown with [this extension](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607). Publish markdown in [MapLibre GitHub Discussions](https://github.com/maplibre/maplibre/discussions/categories/technical-steering-committee-meetings)
 
-The meeting is to be announced as "The MapLibre Technical Steering Committee Meeting - [month] [ordinal-number], [year] (MapLibre GL JS/MapLibre Native)". Reason for that is that anyone new joining might be able to find information quicker rather than not knowing of its abbreviation TSC.
+The meeting is to be announced as "The MapLibre Technical Steering Committee Meeting - [month] [ordinal-number], [year] (MapLibre GL JS/MapLibre Native)". Reason for that is anyone new joining might be able to find information quicker rather than not knowing of its abbreviation TSC.
