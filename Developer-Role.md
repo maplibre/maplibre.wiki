@@ -20,6 +20,7 @@ TBA
 |---|---|
 |[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
+|[Andrew Scott](https://github.com/visitskyworld) | 0 |
 |[Astrid Günther](https://github.com/astridx)| 0 |
 |[Birk Skyum](https://github.com/birkskyum)| 4500 |
 |[Chin Fan](https://github.com/typebrook)| 0 |
