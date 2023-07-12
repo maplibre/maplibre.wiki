@@ -18,6 +18,7 @@ TBA
 
 |Name|Total Bounties earned ($)|
 |---|---|
+|[Alex Polvi](github.com/polvi)| 0|
 |[Ali Guvenaltin](https://github.com/Alistoteless)| 0 |
 |[Aidan Hendrickson](https://github.com/SnailBones)| 100 |
 |[Andrew Scott](https://github.com/visitskyworld) | 0 |
