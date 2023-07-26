@@ -8,8 +8,8 @@ Onboarding:
 * Give access to repositories in GitHub by adding [as external collaborators](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/adding-outside-collaborators-to-repositories-in-your-organization)
 * Include team member in [*all* MapLibre Slack channels](https://slack.openstreetmap.us)
 * Invitation to monthly [TSC meeting](https://maplibre.org/charter/#technical-steering-committee)
-* Introduction to MapLibre project, including project specifics
-* Give first week-scale tasks
+* Introduction to MapLibre project, including project specifics, and its [strategy](https://drive.google.com/file/d/1F5abpGx8VlVse4SHGwxgRRY1wQ29i-0_/view)
+* Give first week-scale tasks in MapLibre Native](https://github.com/maplibre/maplibre-native/issues) or [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/issues)
 * Share (individual) quarterly goals
 
 Offboarding:
