@@ -15,4 +15,4 @@ Onboarding:
 Offboarding:
 
 * Revert the above
-* Hand over left-over tasks and share latest communication with maintainer of the relevant repository as well as one of the coordinators 
+* Hand over left-over tasks and share latest communication with maintainer of the relevant repository as well as with one of the coordinators 
