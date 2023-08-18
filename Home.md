@@ -1,1 +1,1 @@
-Welcome to the MapLibre wiki!
+Welcome to the MapLibre wiki!🗺️ 
