@@ -18,6 +18,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Ali Guvenaltin](https://github.com/Alistoteless)|
 |[Aidan Hendrickson](https://github.com/SnailBones)|
 |[Andrew Scott](https://github.com/visitskyworld) |
+|[Arkadiusz Gotfryd](https://github.com/arekgotfryd)|
 |[Astrid Günther](https://github.com/astridx)|
 |[Birk Skyum](https://github.com/birkskyum)|
 |[Chin Fan](https://github.com/typebrook)|
