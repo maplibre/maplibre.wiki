@@ -34,6 +34,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Iván Sánchez Ortega](https://github.com/IvanSanchez)|
 |[Javier Rivasés](https://github.com/neocaos)|
 |[Jashanpreet Singh](https://github.com/jashanbhullar)|
+|[Junghyun Park](https://github.com/parkjh688)|
 |[Justas Brazauskas](https://github.com/jutaz)|
 |[Kacper Goliński](https://github.com/caspg)|
 |[Krishna Lodha](https://github.com/krishnaglodha)|
