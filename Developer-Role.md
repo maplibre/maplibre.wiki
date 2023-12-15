@@ -51,5 +51,6 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Victor Tempranova](https://github.com/tempranova)|
 |[Vincent Cui](https://github.com/Vincent-Cui)|
 |[Vinayak Kulkarni](https://github.com/vinayakkulkarni)|
+|[Vivian Larrieu](https://github.com/Pheonor)|
 |[Xiaoming Fu](https://github.com/xiaomingfu)|
 |[Zeev Stadler](https://github.com/zstadler)|
