@@ -9,7 +9,6 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 ## Current Role Holders
 
   * [Bart Louwers](https://github.com/louwers)
-  * [Ovidiu Voda](https://github.com/ovivoda)
 
 ## Requirements
 
