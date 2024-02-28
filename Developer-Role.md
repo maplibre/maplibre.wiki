@@ -44,6 +44,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Paweł Fertyk](https://github.com/pfertyk/)|
 |[Sachin Jadhav](https://github.com/sachie026)|
 |[Sam Rubarema](https://github.com/barema4/)|
+|[Sergei Bachinin](https://github.com/sbachinin)|
 |[Sid Verma](https://github.com/mavidser)|
 |[Sovas Tiwari](https://github.com/subashtiwari1010)|
 |[Tadej Novak](https://github.com/ntadej)|
