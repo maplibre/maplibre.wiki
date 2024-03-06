@@ -37,7 +37,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Junghyun Park](https://github.com/parkjh688)|
 |[Justas Brazauskas](https://github.com/jutaz)|
 |[Kacper Goliński](https://github.com/caspg)|
-|[Kapil Gauravan Venkatesan])(https://github.com/kapil-grv)|
+|[Kapil Gauravan Venkatesan](https://github.com/kapil-grv)|
 |[Krishna Lodha](https://github.com/krishnaglodha)|
 |[Lasana Murray](https://github.com/metasansana)|
 |[Manish Kumar](https://github.com/manishhansal)|
