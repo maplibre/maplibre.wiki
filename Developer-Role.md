@@ -44,6 +44,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Manish Kumar](https://github.com/manishhansal)|
 |[Muhammad Umair](https://github.com/mumairr)|
 |[Paweł Fertyk](https://github.com/pfertyk/)|
+|[Rain Lee](https://github.com/WuMianZhi)|
 |[Sachin Jadhav](https://github.com/sachie026)|
 |[Sam Rubarema](https://github.com/barema4/)|
 |[Sergei Bachinin](https://github.com/sbachinin)|
