@@ -28,6 +28,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Dinesh Bhattarai](https://github.com/dineshdb/)|
 |[Dinh Loc Nguyen](https://github.com/michael-loc009)|
 |[Dzmitry Makei](https://github.com/AwfulStarfish62)|
+|[Emidio Torre](https://github.com/emidiotorre)|
 |[Fynn Godau](https://github.com/fynngodau)|
 |[Hai Nguyen](https://github.com/hami9x)|
 |[Harel Mazor](https://github.com/HarelM)|
