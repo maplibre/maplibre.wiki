@@ -17,6 +17,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Alex Polvi](github.com/polvi)|
 |[Ali Guvenaltin](https://github.com/Alistoteless)|
 |[Aidan Hendrickson](https://github.com/SnailBones)|
+|[Andrew Olsen](https://github.com/olsen232)|
 |[Andrew Scott](https://github.com/visitskyworld) |
 |[Arkadiusz Gotfryd](https://github.com/arekgotfryd)|
 |[Astrid Günther](https://github.com/astridx)|
