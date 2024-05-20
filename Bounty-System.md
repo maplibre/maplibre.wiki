@@ -18,7 +18,7 @@ The amounts allocated to Bounty Directions are pre-approved budgets. If an indiv
 
 ### Maintainers
 
-The Maintainers for [Native](https://github.com/maplibre/maplibre/wiki/Maintainer-Native-Role) and [Web](https://github.com/maplibre/maplibre/wiki/Maintainer-Web-Role) are responsible for the allocation of resources within a Bounty Direction to individual Bounties. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
+The Maintainers for Native and Web are responsible for the allocation of resources within a Bounty Direction to individual Bounties. GitHub Issues are used to describe the scope and deliverable of a Bounty and labels are used to define the cash prize.
 
 Maintainers shall not increase the scope of a Bounty ticket once somebody has started working on it. If more work is required, new Bounty tickets should be created instead.
 
