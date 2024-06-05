@@ -14,7 +14,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 
 |Name|
 |---|
-|[Alex Polvi](github.com/polvi)|
+|[Alex Polvi](https://github.com/polvi)|
 |[Ali Guvenaltin](https://github.com/Alistoteless)|
 |[Aidan Hendrickson](https://github.com/SnailBones)|
 |[Andrew Olsen](https://github.com/olsen232)|
