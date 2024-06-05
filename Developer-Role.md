@@ -23,7 +23,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Astrid Günther](https://github.com/astridx)|
 |[Birk Skyum](https://github.com/birkskyum)|
 |[Chin Fan](https://github.com/typebrook)|
-|[Christian Neumann]|(https://github.com/chrneumann)|
+|[Christian Neumann](https://github.com/chrneumann)|
 |[Cuong Nguyen](https://github.com/manhcuongincusar1)|
 |[Dan Krol](https://github.com/orblivion/)|
 |[David Martínez Cervantes](https://github.com/davidmacer)|
