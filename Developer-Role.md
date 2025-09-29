@@ -46,6 +46,7 @@ Openings for the Role will be shown at [https://maplibre.org/jobs/](https://mapl
 |[Kapil Gauravan Venkatesan](https://github.com/kapil-grv)|
 |[Krishna Lodha](https://github.com/krishnaglodha)|
 |[Lasana Murray](https://github.com/metasansana)|
+|[Lucas Wojciechowski](https://github.com/lucaswoj)|
 |[Manish Kumar](https://github.com/manishhansal)|
 |[Muhammad Umair](https://github.com/mumairr)|
 |[Paweł Fertyk](https://github.com/pfertyk/)|
